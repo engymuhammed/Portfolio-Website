@@ -1,0 +1,17 @@
+<section id="projects" class="py-5 bg-light">
+  <div class="container">
+    <h2>Projects</h2>
+    <div class="row">
+      <div class="col-md-4 mb-3" *ngFor="let p of projects">
+        <div class="card shadow-sm">
+          <img [src]="p.image" class="card-img-top" alt="{{p.title}}">
+          <div class="card-body">
+            <h5 class="card-title">{{p.title}}</h5>
+            <p class="card-text">{{p.description}}</p>
+            <a [href]="p.link" class="btn btn-outline-primary btn-sm" target="_blank">View</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
